@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "hello123-hFDx.aternos.me",
+    "ip": "hamlet.aternos.host:43795",
     "port": 63642,
     "version": "1.20.1",
     "try-creative": false
